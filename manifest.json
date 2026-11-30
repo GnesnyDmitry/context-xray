@@ -1,0 +1,10 @@
+{
+  "id": "context-xray",
+  "name": "Context X-ray",
+  "version": "0.2.0",
+  "minAppVersion": "1.4.0",
+  "description": "See what Claude Code reads in your vault: live session colors, routes, replay of how context grew, and path-reference links on the graph.",
+  "author": "GnesnyDmitry",
+  "isDesktopOnly": true,
+  "authorUrl": "https://github.com/GnesnyDmitry"
+}
