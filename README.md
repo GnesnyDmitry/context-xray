@@ -46,10 +46,11 @@ Needs Obsidian desktop and Python 3 (Windows: install it from python.org). Recor
 
 ## What `/xray` finds
 
+- **Stale briefings** — notes sessions start from that are older than the decisions beside them, so work follows outdated rules. Shown first.
 - **Misses** — what Claude looked for and didn't find: missing or misplaced notes.
 - **Stale reads** — old or archived notes it still opens.
 - **Heavy notes** — big files almost every session reads (tokens every time).
-- **Re-reads and searching** — notes that are hard to find or too long.
+- **Re-reads and searching** — notes that are hard to find or too long. A re-read counts as waste only when the file is unchanged and still in context: reads after compaction and reads of a file that changed (a re-rendered image, an edited note) are counted apart, not as waste.
 - **Rework loops** — a vague request followed by corrections ("no, darker", "again") in any language, and what to write down so the first answer lands.
 - **Dead notes** — notes no session opened in the period.
 
